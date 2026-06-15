@@ -54,3 +54,5 @@ def delete_user(user_id: int):
     db.commit()
     db.close()
     return {"pesan": "User berhasil di hapus"}
+
+#hai
